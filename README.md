@@ -7,7 +7,7 @@
     <div class="wrap">
       <div class="contact">
         <div><div class="section-kicker">Have an opportunity or idea?</div><h2>Let's connect.</h2><p>I'd be happy to hear from you. Add your preferred email address and professional profile links before publishing.</p></div>
-        <a class="button" href="mailto:akashsuresh112007@gmail.com.com">CONNECT 🖇️</a>
+        <a class="button" href="mailto:akashsuresh112007@gmail.com">CONNECT 🖇️</a>
       </div>
     </div>
   </section>
